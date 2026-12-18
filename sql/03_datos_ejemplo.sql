@@ -1,8 +1,3 @@
--- ============================================================
--- MG Motor - Paso 3 (OPCIONAL): datos de ejemplo para probar la aplicación
--- Precios ilustrativos, no corresponden a una lista de precios oficial.
--- Los RUT de ejemplo son ficticios.
--- ============================================================
 USE mg_motor_db;
 
 INSERT INTO VEHICULO (codigo_unidad, vin, modelo, anio, color, precio_base, estado, id_tipo, carroceria, transmision, rendimiento, traccion, maletero_litros, filas_asientos, autonomia_km, bateria_kwh, tipo_cargador) VALUES
