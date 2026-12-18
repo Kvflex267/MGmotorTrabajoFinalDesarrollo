@@ -12,7 +12,7 @@ public class VehiculoElectricoMG extends VehiculoMG {
         super(codigoUnidad, vin, modelo, anio, color, precioBase);
         this.autonomiaKm = autonomiaKm;
         this.capacidadBateriaKwh = capacidadBateriaKwh;
-        this.tipoCargador = tipoCargador.
+        this.tipoCargador = tipoCargador;
     }
 
     @Override
