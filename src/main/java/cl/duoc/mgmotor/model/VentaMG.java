@@ -9,7 +9,7 @@ public class VentaMG {
     private String medioPago;
     private double montoFinal;
     private ClienteMG cliente;
-    private VehiculoMG vehiculo;
+    private VehiculoMG vehiculo
 
     public VentaMG(String codigoVenta, LocalDate fechaVenta, String medioPago,
                    ClienteMG cliente, VehiculoMG vehiculo) {
