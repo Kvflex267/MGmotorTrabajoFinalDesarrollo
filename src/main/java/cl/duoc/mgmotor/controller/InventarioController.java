@@ -174,9 +174,7 @@ public class InventarioController {
         }
     }
 
-    // ------------------------------------------------------------------
-    // Utilidades internas
-    // ------------------------------------------------------------------
+ 
 
     private VehiculoMG obtenerSeleccion() {
         VehiculoMG v = tablaVehiculos.getSelectionModel().getSelectedItem();
