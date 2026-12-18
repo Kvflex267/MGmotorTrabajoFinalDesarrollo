@@ -1,6 +1,3 @@
--- ============================================================
--- MG Motor - Paso 2: DDL del modelo físico relacional (3FN)
--- ============================================================
 USE mg_motor_db;
 
 CREATE TABLE TIPO_VEHICULO (
