@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefWidth="620.0" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.mgmotor.controller.CotizacionController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label style="-fx-font-size: 18; -fx-font-weight: bold;" text="Cotización en línea" />
+      <Label fx:id="lblVehiculo" wrapText="true" text="Unidad" />
+      <Label fx:id="lblPrecioFinal" style="-fx-font-weight: bold;" text="Precio final" />
+      <HBox alignment="CENTER_LEFT" spacing="10.0">
+         <children>
+            <Label text="Pie inicial (%)" />
+            <TextField fx:id="txtPie" prefWidth="80.0" />
+            <Button defaultButton="true" mnemonicParsing="false" onAction="#onCalcular" text="Calcular" />
+         </children>
+      </HBox>
+      <Label fx:id="lblPieMonto" text="Pie inicial" />
+      <TableView fx:id="tablaCuotas" prefHeight="220.0">
+         <columns>
+            <TableColumn fx:id="colMeses" prefWidth="90.0" text="Plazo (meses)" />
+            <TableColumn fx:id="colCuotaSinPie" prefWidth="150.0" text="Cuota sin pie" />
+            <TableColumn fx:id="colCuotaConPie" prefWidth="150.0" text="Cuota con pie" />
+            <TableColumn fx:id="colTotalConPie" prefWidth="190.0" text="Total pagado (pie + cuotas)" />
+         </columns>
+      </TableView>
+      <Label style="-fx-text-fill: #5f6368;" text="Tasa mensual referencial: 1,25%. Valores estimados, sujetos a evaluación comercial." />
+      <HBox alignment="CENTER_RIGHT">
+         <children>
+            <Button fx:id="btnCerrar" cancelButton="true" mnemonicParsing="false" onAction="#onCerrar" text="Cerrar" />
+         </children>
+      </HBox>
+   </children>
+</VBox>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefWidth="520.0" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.mgmotor.controller.FormularioVentaController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label style="-fx-font-size: 18; -fx-font-weight: bold;" text="Formalizar orden de compra" />
+      <Label fx:id="lblVehiculo" wrapText="true" text="Unidad" />
+      <Label fx:id="lblPrecioFinal" style="-fx-font-weight: bold;" text="Precio final" />
+      <Separator />
+      <Label style="-fx-font-weight: bold;" text="Datos del cliente" />
+      <GridPane hgap="10.0" vgap="8.0">
+         <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="10.0" prefWidth="170.0" />
+            <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="280.0" />
+         </columnConstraints>
+         <children>
+            <Label text="RUT" GridPane.rowIndex="0" />
+            <HBox spacing="8.0" GridPane.columnIndex="1" GridPane.rowIndex="0">
+               <children>
+                  <TextField fx:id="txtRut" HBox.hgrow="ALWAYS" promptText="12345678-9" />
+                  <Button mnemonicParsing="false" onAction="#onBuscarCliente" text="Buscar" />
+               </children>
+            </HBox>
+            <Label text="Nombre completo" GridPane.rowIndex="1" />
+            <TextField fx:id="txtNombre" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="Correo electrónico" GridPane.rowIndex="2" />
+            <TextField fx:id="txtCorreo" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label text="Teléfono" GridPane.rowIndex="3" />
+            <TextField fx:id="txtTelefono" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+      <Separator />
+      <Label style="-fx-font-weight: bold;" text="Condiciones de la venta" />
+      <GridPane hgap="10.0" vgap="8.0">
+         <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="10.0" prefWidth="170.0" />
+            <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="280.0" />
+         </columnConstraints>
+         <children>
+            <Label text="Medio de pago" GridPane.rowIndex="0" />
+            <ComboBox fx:id="cmbMedioPago" maxWidth="1.7976931348623157E308" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="Fecha de venta" GridPane.rowIndex="1" />
+            <DatePicker fx:id="dpFecha" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+         </children>
+      </GridPane>
+      <HBox alignment="CENTER_RIGHT" spacing="10.0">
+         <children>
+            <Button fx:id="btnCancelar" cancelButton="true" mnemonicParsing="false" onAction="#onCancelar" text="Cancelar" />
+            <Button defaultButton="true" mnemonicParsing="false" onAction="#onConfirmar" text="Confirmar venta" />
+         </children>
+      </HBox>
+   </children>
+</VBox>

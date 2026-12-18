@@ -1,0 +1,21 @@
+# Artefactos de compilación
+target/
+build/
+bin/
+*.class
+*.jar
+
+# IDEs
+.idea/
+.classpath
+.project
+.settings/
+nbproject/private/
+nbbuild/
+nbdist/
+nb-configuration.xml
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="650.0" prefWidth="1150.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.mgmotor.controller.InventarioController">
+   <top>
+      <VBox spacing="10.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="10.0" left="15.0" right="15.0" top="15.0" />
+         </padding>
+         <children>
+            <Label style="-fx-font-size: 22; -fx-font-weight: bold;" text="Concesionaria Oficial MG Motor - Inventario 0 km" />
+            <HBox alignment="CENTER_LEFT" spacing="10.0">
+               <children>
+                  <TextField fx:id="txtFiltroGlobal" prefWidth="320.0" promptText="Buscar por modelo, código de unidad o VIN..." />
+                  <Button mnemonicParsing="false" onAction="#onNuevoVehiculo" text="Nuevo vehículo" />
+                  <Button mnemonicParsing="false" onAction="#onCotizar" text="Cotizar" />
+                  <Button mnemonicParsing="false" onAction="#onReservar" text="Reservar" />
+                  <Button mnemonicParsing="false" onAction="#onFormalizarVenta" text="Formalizar venta" />
+                  <Button mnemonicParsing="false" onAction="#onEliminar" text="Eliminar" />
+                  <Button mnemonicParsing="false" onAction="#onRecargar" text="Recargar" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </top>
+   <center>
+      <TableView fx:id="tablaVehiculos" BorderPane.alignment="CENTER">
+         <columns>
+            <TableColumn fx:id="colCodigo" prefWidth="90.0" text="Código" />
+            <TableColumn fx:id="colVin" prefWidth="170.0" text="VIN" />
+            <TableColumn fx:id="colModelo" prefWidth="120.0" text="Modelo" />
+            <TableColumn fx:id="colTipo" prefWidth="130.0" text="Tipo" />
+            <TableColumn fx:id="colAnio" prefWidth="70.0" text="Año" />
+            <TableColumn fx:id="colPrecioBase" prefWidth="130.0" text="Precio base" />
+            <TableColumn fx:id="colPrecioFinal" prefWidth="130.0" text="Precio final" />
+            <TableColumn fx:id="colEstado" prefWidth="110.0" text="Estado" />
+         </columns>
+         <BorderPane.margin>
+            <Insets left="15.0" right="15.0" />
+         </BorderPane.margin>
+      </TableView>
+   </center>
+   <bottom>
+      <HBox alignment="CENTER_LEFT" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="12.0" left="15.0" right="15.0" top="12.0" />
+         </padding>
+         <children>
+            <Label fx:id="lblStock" text="Stock en sala" />
+         </children>
+      </HBox>
+   </bottom>
+</BorderPane>
