@@ -1,4 +1,4 @@
-package cl.duoc.mgmotor.controller;
+package cl.duoc.mgmotor.controller;,
 
 import cl.duoc.mgmotor.model.AutoSedanHatchback;
 import cl.duoc.mgmotor.model.SuvMG;
